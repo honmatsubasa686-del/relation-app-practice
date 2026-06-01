@@ -64,3 +64,30 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+
+
+# relation-app-practice
+
+## 概要
+COACHTECH 教材 Tutorial 9-5「リレーション ハンズオン演習」で作成した成果物です。
+ 投稿一覧ページ、Laravelのリレーション入門（投稿詳細ページ）の作成
+
+## 使用技術
+- PHP 8.x
+- Laravel 10.x
+- Eloquent ORM（hasMany / belongsTo / belongsToMany）
+- MySQL
+
+## 学んだこと
+1対多リレーション（hasMany / belongsTo）と多対多リレーション（belongsToMany）の定義
+リレーション越しのデータアクセス（$post->comments など）
+Eager Loading（with()）でN+1問題を回避する仕組み
+
+## 動作確認
+http://localhost/posts にアクセス
+/postsにアクセスすると投稿一覧が表示される
+ 各投稿にコメント数が表示される
+ 各投稿にタグが表示される
+ /posts/{id}にアクセスすると投稿詳細とコメント一覧が表示される
+ /posts?tag=Laravelでタグ絞り込みができる
